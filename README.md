@@ -29,8 +29,6 @@ HAVEN permet de publier, rechercher et visiter des biens immobiliers. L'objectif
 | Frontend | HTMX, Alpine.js, Tailwind CSS, django-cotton, Lucide Icons |
 | Cartographie | Leaflet, Nominatim |
 | IA | Groq API |
-| Stockage | Cloudflare R2 |
-| E-mail | Brevo |
 | Déploiement prévu | Railway |
 
 ## Structure du projet
@@ -58,14 +56,7 @@ Services requis en parallèle : PostgreSQL, Redis et un worker Celery (`celery -
 
 ## Variables d'environnement
 
-À renseigner dans `.env` : clés de base de données, `SECRET_KEY`, identifiants Google OAuth, clé Groq, clé Brevo, URL Redis.
-
-## Pistes d'évolution
-
-- Recherche de proximité avec GeoDjango / PostGIS et django-filter
-- Monétisation par abonnements et annonces boostées (LigdiCash, Dexpay)
-- Application mobile (Flutter)
-- Déploiement sur Railway
+À renseigner dans `.env` : clés de base de données, `SECRET_KEY`, identifiants Google OAuth, clé Groq,URL Redis.
 
 ## Licence
 
