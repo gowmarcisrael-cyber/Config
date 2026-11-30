@@ -57,7 +57,3 @@ Services requis en parallèle : PostgreSQL, Redis et un worker Celery (`celery -
 ## Variables d'environnement
 
 À renseigner dans `.env` : clés de base de données, `SECRET_KEY`, identifiants Google OAuth, clé Groq,URL Redis.
-
-## Licence
-
-À définir.
